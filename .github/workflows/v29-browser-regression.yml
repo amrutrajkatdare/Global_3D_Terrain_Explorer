@@ -1,6 +1,8 @@
 name: V29 Browser Regression Tests
 
 on:
+  push:
+    branches: [diagnose-tile-flicker]
   pull_request:
     branches: [main]
   workflow_dispatch:
